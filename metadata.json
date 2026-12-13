@@ -1,0 +1,8 @@
+{
+  "name": "Falling Bodies & Vertically Thrown Objects Studio",
+  "description": "Interactive high-contrast physics simulation studio exploring Galileo's laws of falling bodies, vacuum tube free fall, vertically thrown upward motion, mid-air collisions, and rising balloon drops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
